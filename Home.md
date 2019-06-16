@@ -1,4 +1,4 @@
-![dijagram](https://user-images.githubusercontent.com/41929562/59567681-f6088080-9070-11e9-94c4-38d4acc77a51.jpeg)Opis:
+Opis:
 
 Projekat se sastoji od oglasa, korisnika koji prave oglase, kategorija kojima oglasi pripadaju i komentarima na oglase. Sadrzi Api i MVC projekte. Koriste se servisi kroz interfejse i komande.
 
@@ -11,3 +11,4 @@ Web aplikacija obezbedjuje CRUD za Users, Ads I Categories i vraca potrebne info
 Odradjena je klijentska i serverska validacija. Za rad sa bazom koriscen je CodeFirst pristup.
 
 Dijagram baze:
+![dijagram](https://user-images.githubusercontent.com/41929562/59567681-f6088080-9070-11e9-94c4-38d4acc77a51.jpeg)
