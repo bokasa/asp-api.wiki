@@ -8,7 +8,7 @@ Api aplikacija obezbedjue CRUD za kljucne entitete ( Users i Ads ) i vraca potre
 
 Web aplikacija obezbedjuje CRUD za Users, Ads I Categories i vraca potrebne informacije i statusne kodove.
 
-Odradjena je klijentska i serverska validacija. Za rad sa bazom koriscen je CodeFirst pristup.
+Odradjeno je slanje maila, pretraga, klijentska i serverska validacija. Za rad sa bazom koriscen je CodeFirst pristup.
 
 Dijagram baze:
 
