@@ -11,4 +11,6 @@ Web aplikacija obezbedjuje CRUD za Users, Ads I Categories i vraca potrebne info
 Odradjena je klijentska i serverska validacija. Za rad sa bazom koriscen je CodeFirst pristup.
 
 Dijagram baze:
+
+
 ![dijagram](https://user-images.githubusercontent.com/41929562/59567681-f6088080-9070-11e9-94c4-38d4acc77a51.jpeg)
