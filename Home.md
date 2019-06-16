@@ -1,4 +1,4 @@
-Opis:
+![dijagram](https://user-images.githubusercontent.com/41929562/59567681-f6088080-9070-11e9-94c4-38d4acc77a51.jpeg)Opis:
 
 Projekat se sastoji od oglasa, korisnika koji prave oglase, kategorija kojima oglasi pripadaju i komentarima na oglase. Sadrzi Api i MVC projekte. Koriste se servisi kroz interfejse i komande.
 
